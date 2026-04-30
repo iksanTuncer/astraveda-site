@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>شروط الاستخدام — أسترافيدا</title>
+<meta name="description" content="شروط استخدام أسترافيدا — الحقوق والالتزامات وحدود المسؤولية المتعلقة باستخدام التطبيق." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg-deep: #0a0a1f; --bg-mid: #131336; --gold: #d4af37; --gold-soft: #e6c659; --lilac: #b8a4d4; --text: #ece8f5; --text-soft: #a39db8; --border: rgba(212, 175, 55, 0.18); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Tajawal', sans-serif; background: var(--bg-deep); color: var(--text); line-height: 1.85; min-height: 100vh; direction: rtl; }
+  body::before { content: ''; position: fixed; inset: 0; background: radial-gradient(2px 2px at 15% 20%, white, transparent), radial-gradient(1px 1px at 60% 40%, white, transparent), radial-gradient(1.5px 1.5px at 80% 70%, white, transparent), radial-gradient(1px 1px at 30% 80%, white, transparent), radial-gradient(circle at 20% 30%, rgba(180, 130, 220, 0.1), transparent 50%); background-size: 200% 200%, 200% 200%, 200% 200%, 200% 200%, 100% 100%; opacity: 0.4; z-index: -1; }
+  header { padding: 1.8rem 2rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: rgba(10, 10, 31, 0.85); backdrop-filter: blur(12px); z-index: 100; flex-wrap: wrap; gap: 1rem; }
+  .logo { font-family: 'Amiri', serif; font-size: 1.7rem; font-weight: 700; color: var(--gold); text-decoration: none; display: flex; align-items: center; gap: 0.6rem; }
+  .logo-icon { font-size: 1.4rem; filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.5)); }
+  .header-right { display: flex; align-items: center; gap: 1.5rem; }
+  nav ul { list-style: none; display: flex; gap: 2rem; }
+  nav a { color: var(--text-soft); text-decoration: none; font-size: 0.95rem; transition: color 0.3s ease; }
+  nav a:hover, nav a.active { color: var(--gold); }
+  .lang-switch { display: flex; gap: 0.4rem; border-right: 1px solid var(--border); padding-right: 1.5rem; }
+  .lang-switch a { font-family: 'Inter', sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; padding: 0.3rem 0.5rem; color: var(--text-soft); text-decoration: none; transition: color 0.3s ease; }
+  .lang-switch a.active { color: var(--gold); }
+  .lang-switch a:hover { color: var(--gold); }
+  main { max-width: 820px; margin: 0 auto; padding: 4rem 2rem 6rem; }
+  .page-eyebrow { font-family: 'Amiri', serif; font-style: italic; color: var(--lilac); font-size: 1.05rem; margin-bottom: 1rem; text-align: center; }
+  h1 { font-family: 'Amiri', serif; font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 700; text-align: center; margin-bottom: 0.5rem; background: linear-gradient(180deg, #fff 0%, var(--gold-soft) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .last-updated { text-align: center; color: var(--text-soft); font-size: 0.92rem; margin-bottom: 3.5rem; font-style: italic; }
+  h2 { font-family: 'Amiri', serif; font-size: 1.85rem; font-weight: 700; color: var(--gold); margin-top: 3rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
+  h3 { font-family: 'Amiri', serif; font-size: 1.35rem; font-weight: 700; color: var(--text); margin-top: 1.8rem; margin-bottom: 0.6rem; }
+  p { color: var(--text-soft); margin-bottom: 1rem; font-size: 1.02rem; }
+  ul { color: var(--text-soft); margin: 1rem 1.5rem 1.2rem 0; font-size: 1.02rem; }
+  ul li { margin-bottom: 0.5rem; }
+  strong { color: var(--text); font-weight: 700; }
+  a { color: var(--gold); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .intro-box { padding: 1.8rem; border: 1px solid var(--border); background: linear-gradient(145deg, rgba(26, 26, 74, 0.4), rgba(19, 19, 54, 0.2)); border-radius: 4px; margin-bottom: 2.5rem; }
+  .intro-box p { margin-bottom: 0; }
+  .warning-box { padding: 1.5rem; border: 1px dashed var(--gold); border-radius: 4px; background: rgba(212, 175, 55, 0.05); margin: 1.5rem 0; }
+  .warning-box p { margin-bottom: 0; color: var(--text); }
+  footer { padding: 3rem 2rem 2rem; border-top: 1px solid var(--border); text-align: center; color: var(--text-soft); font-size: 0.92rem; }
+  footer .footer-links { margin-bottom: 1.5rem; display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; }
+  footer a { color: var(--text-soft); text-decoration: none; }
+  footer a:hover { color: var(--gold); }
+  footer .copyright { opacity: 0.6; font-size: 0.85rem; }
+  @media (max-width: 768px) { header { padding: 1.2rem 1rem; } .header-right { gap: 1rem; flex-wrap: wrap; } nav ul { gap: 1rem; } nav a { font-size: 0.85rem; } .lang-switch { padding-right: 1rem; } main { padding: 2.5rem 1.2rem 4rem; } }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index-ar.html" class="logo"><span class="logo-icon">✦</span><span>أسترافيدا</span></a>
+  <div class="header-right">
+    <nav>
+      <ul>
+        <li><a href="index-ar.html">الرئيسية</a></li>
+        <li><a href="privacy-ar.html">الخصوصية</a></li>
+        <li><a href="terms-ar.html" class="active">الشروط</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch">
+      <a href="terms.html">TR</a>
+      <a href="terms-en.html">EN</a>
+      <a href="terms-ar.html" class="active">AR</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page-eyebrow">✦ الاتفاقية ✦</div>
+  <h1>شروط الاستخدام</h1>
+  <p class="last-updated">آخر تحديث: ٣٠ أبريل ٢٠٢٦</p>
+
+  <div class="intro-box">
+    <p>باستخدامك تطبيق أسترافيدا فإنك توافق على شروط الاستخدام التالية. يُرجى قراءة هذه الشروط بعناية. إذا كنت لا توافق على هذه الشروط، فلا تستخدم التطبيق.</p>
+  </div>
+
+  <h2>١. طبيعة الخدمة</h2>
+  <p>أسترافيدا تطبيق للهواتف المحمولة يقدّم محتوى <strong>للترفيه والاستكشاف الشخصي</strong>، بما في ذلك قراءات التاروت والأبراج وفنجان القهوة وتفسير الأحلام والخرائط الفلكية.</p>
+
+  <div class="warning-box">
+    <p><strong>تنويه مهم:</strong> جميع القراءات والتوقعات والمحتويات المقدَّمة في التطبيق مُخصَّصة فقط للترفيه والاستكشاف الفكري. ولا تحمل صفة علمية، ولا تُعتبر بديلاً عن النصائح الطبية أو القانونية أو المالية أو النفسية. للقرارات المهمة، يُرجى استشارة المتخصصين في المجال المعني.</p>
+  </div>
+
+  <h2>٢. السن والأهلية</h2>
+  <p>يجب أن تكون قد بلغت <strong>الثالثة عشرة من العمر</strong> على الأقل لاستخدام التطبيق. على المستخدمين دون سن الثامنة عشرة استخدام التطبيق تحت إشراف ولي أمر أو وصي قانوني. قد يكون بعض المحتوى مُصمَّماً للمستخدمين البالغين من العمر ١٨ عاماً وما فوق.</p>
+
+  <h2>٣. الحساب والأمن</h2>
+  <p>قد يتطلب التطبيق إنشاء حساب. أنت مسؤول عن الحفاظ على سرية معلومات حسابك وعن جميع الأنشطة التي تتم في إطار حسابك. إذا لاحظت أي استخدام غير مصرّح به، فيجب عليك إبلاغنا فوراً.</p>
+
+  <h2>٤. الاستخدام المقبول</h2>
+  <p>توافق على <strong>عدم استخدام</strong> التطبيق بالطرق التالية:</p>
+  <ul>
+    <li>لأغراض مخالفة للقانون أو النظام العام أو الأخلاق العامة</li>
+    <li>بطرق تنتهك حقوق الآخرين</li>
+    <li>بإساءة استخدام موارد النظام عبر أدوات آلية (روبوتات، أدوات استخراج)</li>
+    <li>عبر الهندسة العكسية أو نسخ الكود المصدر أو إعادة إنتاجه</li>
+    <li>لتحميل برامج خبيثة أو فيروسات أو أكواد ضارة</li>
+    <li>بتقديم هوية مزيّفة أو معلومات مضلّلة</li>
+  </ul>
+
+  <h2>٥. محتوى المستخدم</h2>
+  <p>تحتفظ بحقوقك على الصور التي تحمّلها (مثل صور فناجين القهوة)، والأسئلة التي تطرحها، والأحلام التي تشاركها. ومع ذلك، فإنك تمنحنا الإذن بمعالجة هذا المحتوى وحفظه ومشاركته عند الضرورة مع مزوّدي الخدمات الخارجيين (مثل خدمات الذكاء الاصطناعي) لغرض تقديم الخدمات لك.</p>
+  <p>تُقرّ بأن المحتوى الذي تحمّله لا ينتهك حقوق أي طرف ثالث، وأنه قانوني، وأنك مسؤول عن المحتوى.</p>
+
+  <h2>٦. الملكية الفكرية</h2>
+  <p>جميع حقوق الملكية الفكرية المتعلقة بتطبيق أسترافيدا، بما في ذلك الشعار والتصميم والنصوص والمرئيات والكود والعلامة التجارية، مملوكة لأسترافيدا. لا يجوز نسخها أو إعادة إنتاجها أو توزيعها أو استخدامها لأعمال مشتقة دون إذن.</p>
+
+  <h2>٧. الإعلانات ومحتوى الأطراف الخارجية</h2>
+  <p>قد يعرض التطبيق إعلانات عبر Google AdMob. ليس لأسترافيدا تحكّم مباشر بمحتوى الإعلانات؛ ونحن غير مسؤولين عن أي أضرار أو خسائر تنشأ عن الإعلانات أو الروابط التي تنقر عليها.</p>
+
+  <h2>٨. الميزات المدفوعة والاشتراكات</h2>
+  <p>قد تكون بعض ميزات التطبيق مدفوعة أو تتطلّب اشتراكاً. تُجرى جميع عمليات الشراء من خلال متجر Google Play وتخضع لسياسات الدفع والاسترداد الخاصة بـ Google. تحتفظ أسترافيدا بحق تعديل الأسعار وقوائم الميزات بإشعار مسبق.</p>
+  <p>يمكنك إلغاء اشتراكك في أي وقت من خلال إعدادات حساب Google Play. تخضع طلبات الاسترداد لسياسة Google Play.</p>
+
+  <h2>٩. استمرارية الخدمة</h2>
+  <p>نبذل قصارى جهدنا لتقديم خدمة دون انقطاع وخالية من الأخطاء، لكننا لا نضمن أن تكون الخدمة <strong>متاحة دائماً أو خالية من الأخطاء أو آمنة</strong>. قد تتعطل الخدمة مؤقتاً بسبب الصيانة أو التحديثات أو لأسباب تقنية.</p>
+
+  <h2>١٠. تحديد المسؤولية</h2>
+  <p>أسترافيدا <strong>غير مسؤول عن الأضرار المباشرة أو غير المباشرة أو العرضية أو التبعية</strong> الناتجة عن محتوى التطبيق أو القراءات أو قرارات المستخدم. يشمل هذا التحديد فقدان البيانات وفقدان الأرباح والأضرار المعنوية وما شابه ذلك.</p>
+  <p>تقع نتائج القرارات المتخذة بناءً على محتوى القراءات على عاتق المستخدم بالكامل.</p>
+
+  <h2>١١. إنهاء الخدمة</h2>
+  <p>في حال انتهاك هذه الشروط، نحتفظ بحق تعليق حسابك أو إغلاقه دون إشعار مسبق. يمكنك أيضاً حذف حسابك في أي وقت؛ ويتم ذلك من خلال إعدادات التطبيق أو بالتواصل معنا.</p>
+
+  <h2>١٢. التغييرات على هذه الشروط</h2>
+  <p>قد نُحدّث شروط الاستخدام هذه من حين لآخر. سيتم الإعلان عن التغييرات الجوهرية عبر إشعار داخل التطبيق أو البريد الإلكتروني. استمرارك في استخدام التطبيق بعد سريان التغييرات يعني موافقتك على الشروط المُحدَّثة.</p>
+
+  <h2>١٣. القانون الواجب التطبيق والاختصاص القضائي</h2>
+  <p>تخضع هذه الاتفاقية لقوانين جمهورية تركيا. تختص <strong>محاكم ودوائر التنفيذ في إسطنبول</strong> بالنزاعات الناشئة عن هذه الاتفاقية. ويُحفظ اختصاص لجان التحكيم الاستهلاكية بموجب تشريعات حماية المستهلك.</p>
+
+  <h2>١٤. التواصل</h2>
+  <p>لأي استفسارات أو ملاحظات تتعلق بشروط الاستخدام:<br>
+  <strong>البريد الإلكتروني:</strong> <a href="mailto:noreply.astraveda@gmail.com">noreply.astraveda@gmail.com</a></p>
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="index-ar.html">الرئيسية</a>
+    <a href="privacy-ar.html">سياسة الخصوصية</a>
+    <a href="terms-ar.html">شروط الاستخدام</a>
+    <a href="mailto:noreply.astraveda@gmail.com">تواصل معنا</a>
+  </div>
+  <div class="copyright">© ٢٠٢٦ أسترافيدا. جميع الحقوق محفوظة.</div>
+</footer>
+
+</body>
+</html>
